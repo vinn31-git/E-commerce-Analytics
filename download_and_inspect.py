@@ -7,6 +7,8 @@ RAW_DIR = os.path.join("data", "raw")
 FILE_PATH = os.path.join(RAW_DIR, "superstore.csv")
 
 def download_dataset():
+    if not os.path.exists(RAW_DIR):
+        os.makedirs(RAW_DIR)
     print(f"Downloading dataset from {URL}...")
     urllib.request.urlretrieve(URL, FILE_PATH)
     print(f"Dataset successfully downloaded to {FILE_PATH}")

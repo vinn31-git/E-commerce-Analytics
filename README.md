@@ -6,11 +6,12 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
 [![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![Live App](https://img.shields.io/badge/Live_App-Streamlit-success.svg)](https://e-commerce-analytics-vn3vfnuaattngqwp7rjmnk.streamlit.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 An end-to-end, production-ready Business Intelligence platform analyzing global retail data. Features a modular Python backend, automated data pipelines, machine learning forecasting, and a real-time interactive dashboard.
 
-[Explore the Dashboard](#-interactive-dashboard) • [Installation](#-quick-start) • [Project Architecture](#-project-architecture) • [Business Insights](#-key-business-insights)
+[Live Demo](https://e-commerce-analytics-vn3vfnuaattngqwp7rjmnk.streamlit.app/) • [Installation](#-quick-start) • [Project Architecture](#-project-architecture) • [Business Insights](#-key-business-insights)
 
 </div>
 
@@ -33,6 +34,8 @@ All core business logic, data cleaning, and KPI generation are abstracted into r
 ## 🚀 Interactive Dashboard
 
 The project includes a fully interactive Streamlit dashboard. 
+
+🌟 **[Click here to view the live Interactive Dashboard!](https://e-commerce-analytics-vn3vfnuaattngqwp7rjmnk.streamlit.app/)**
 
 ### Features:
 - **Dynamic KPI Cards:** Total Sales, Profit, Profit Margin, and Average Order Value dynamically update based on filters.
@@ -152,6 +155,19 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
+
+---
+
+## 👤 About the Author
+
+I am a passionate Data Analyst and Software Engineer focused on building robust, scalable analytics pipelines and data products. I specialize in turning raw, chaotic data into actionable business intelligence using Python, Machine Learning, and modern dashboarding frameworks.
+
+## 📬 Contact & Links
+
+- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+- **GitHub:** [vinn31-git](https://github.com/vinn31-git)
+- **Portfolio:** [Your Portfolio Website](https://yourwebsite.com)
+- **Email:** [your.email@example.com](mailto:your.email@example.com)
 
 ---
 

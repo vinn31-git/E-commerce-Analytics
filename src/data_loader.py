@@ -22,7 +22,7 @@ def load_csv(file_path: Path | str, encoding: str = 'utf-8') -> pd.DataFrame:
     
     if not path_obj.exists():
         logger.error(f"File not found: {path_obj}")
-        return pd.DataFrame()
+        raise FileNotFoundError(f"File not found: {path_obj}")
         
     try:
         logger.info(f"Attempting to load {path_obj} with encoding '{encoding}'...")
@@ -39,11 +39,11 @@ def load_csv(file_path: Path | str, encoding: str = 'utf-8') -> pd.DataFrame:
             return df
         except Exception as e:
             logger.error(f"Failed to load data with fallback encoding: {e}")
-            return pd.DataFrame()
+            raise
             
     except Exception as e:
         logger.error(f"Unexpected error loading {path_obj}: {e}")
-        return pd.DataFrame()
+        raise
 
 def save_csv(df: pd.DataFrame, file_path: Path | str) -> bool:
     """

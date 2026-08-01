@@ -70,7 +70,10 @@ def generate_report():
         pdf.image(img_path, x=20, w=170)
 
     # Save
-    output_path = os.path.join('reports', 'report.pdf')
+    reports_dir = 'reports'
+    if not os.path.exists(reports_dir):
+        os.makedirs(reports_dir)
+    output_path = os.path.join(reports_dir, 'report.pdf')
     pdf.output(output_path)
     print(f"Report successfully generated at {output_path}")
 

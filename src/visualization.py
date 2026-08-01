@@ -79,7 +79,7 @@ def plot_categorical_bars(df: pd.DataFrame, category_col: str, value_col: str, t
     agg_df = agg_df.sort_values(by=value_col, ascending=False).head(top_n)
     
     fig, ax = plt.subplots(figsize=(10, 6))
-    sns.barplot(data=agg_df, x=value_col, y=category_col, ax=ax, palette="viridis")
+    sns.barplot(data=agg_df, x=value_col, y=category_col, ax=ax, hue=category_col, palette="viridis", legend=False)
     
     ax.set_title(title, fontsize=14, pad=15)
     ax.set_xlabel(value_col, fontsize=12)

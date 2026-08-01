@@ -28,7 +28,16 @@ def load_data():
 try:
     df = load_data()
 except Exception as e:
-    st.error(f"Failed to load dataset: {e}")
+    import traceback
+    st.error(f"Failed to load dataset. Error: {type(e).__name__} - {e}")
+    try:
+        # Check if load_csv might have returned an empty dataframe
+        temp_df = load_csv(PROCESSED_DATA_FILE)
+        st.write("Debug info - is temp_df empty?", temp_df.empty)
+        st.write("Debug info - columns:", list(temp_df.columns))
+        st.write("Debug info - file exists?", os.path.exists(PROCESSED_DATA_FILE))
+    except Exception as inner_e:
+        st.write("Debug info - Error reading csv again:", str(inner_e))
     st.stop()
 
 # ----------------- FILTERS -----------------
