@@ -164,13 +164,12 @@ I am a passionate Data Analyst and Software Engineer focused on building robust,
 
 ## 📬 Contact & Links
 
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/sahasra-chappidi3119/)
 - **GitHub:** [vinn31-git](https://github.com/vinn31-git)
-- **Portfolio:** [Your Portfolio Website](https://yourwebsite.com)
-- **Email:** [your.email@example.com](mailto:your.email@example.com)
+- **Email:** [sahasrachappidi31@gmail.com](mailto:sahasrachappidi31@gmail,com)
 
 ---
 
 <div align="center">
-  <p>Crafted with ❤️ by a Data-Driven Engineer</p>
+  <p>Learn - Code - Grow❤️</p>
 </div>
