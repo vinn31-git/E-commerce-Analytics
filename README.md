@@ -42,14 +42,6 @@ The project includes a fully interactive Streamlit dashboard.
 - **Advanced Filtering:** Slice data by Region, Category, Segment, and State.
 - **Interactive Visualizations:** Built with Plotly for hover-tooltips, zooming, and dynamic scaling.
 
-<details>
-<summary><b>📸 Click to see Dashboard Preview (Placeholder)</b></summary>
-<br>
-<i>*(Note: When you push to GitHub, replace this line with a screenshot of your running Streamlit app!)*</i>
-<br>
-<img src="https://via.placeholder.com/800x400.png?text=Dashboard+Screenshot+Here" alt="Dashboard Preview">
-</details>
-
 ---
 
 ## 🏗️ Project Architecture
